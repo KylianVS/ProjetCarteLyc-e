@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plan du lycée</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <!-- ── Sidebar ───────────────────────────────────────── -->
+  <aside class="sidebar">
+
+    <!-- Search -->
+    <div class="sidebar-search">
+      <div class="search-wrapper">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Rechercher une salle…"
+          autocomplete="off"
+        />
+      </div>
+    </div>
+    <button id="clearBtn" class="pill">Clear</button>
+
+    <!-- Floor toggle -->
+    <div class="floor-toggle">
+      <button class="floor-btn active" data-floor="rdc">Rez-de-chaussée</button>
+      <button class="floor-btn"        data-floor="etage">Étage</button>
+    </div>
+
+    <!-- Room list -->
+    <div id="destinationList" class="room-list"></div>
+
+  </aside>
+
+  <!-- ── Main map ──────────────────────────────────────── -->
+  <main class="main">
+
+    <!-- Status pills -->
+    <div class="toolbar">
+      <span class="pill" id="fileState">Chargement…</span>
+      <span class="pill" id="selectionState">Position : aucune</span>
+      <span class="pill" id="destinationState">Destination : aucune</span>
+      <span class="pill hidden" id="modeState">Mode : sélection</span>
+      <span class="pill hidden" id="fixedState">Départ : libre</span>
+    </div>
+
+    <!-- Canvas -->
+    <div class="canvas-wrap" id="canvasWrap">
+      <div class="canvas-inner" id="canvasInner">
+        <div id="mapStage">
+          <div id="svgContainer"></div>
+          <div id="overlay"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <span id="status">Chargement des fichiers…</span>
+    </div>
+
+  </main>
+
+  <!-- Hidden controls still needed by app.js -->
+  <div style="display:none">
+    <select id="floorSelect"></select>
+    <select id="startSelect"></select>
+    <select id="endSelect"></select>
+    <button id="drawPath"></button>
+    <button id="clearPath"></button>
+    <button id="clearPathFixed"></button>
+    <button id="setStartMode"></button>
+    <button id="setEndMode"></button>
+    <input  id="searchInputFixed" />
+    <span   id="graphInfo"></span>
+  </div>
+
+  <script src="/app.js"></script>
+
+  <!-- Wire floor-toggle buttons to floorSelect -->
+  <script>
+    document.querySelectorAll('.floor-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.floor-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const select = document.getElementById('floorSelect');
+        select.value = btn.dataset.floor;
+        select.dispatchEvent(new Event('change'));
+      });
+    });
+
+    // Keep toggle buttons in sync when floor changes from JS
+    const origFloorSelect = document.getElementById('floorSelect');
+    origFloorSelect.addEventListener('change', () => {
+      document.querySelectorAll('.floor-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.floor === origFloorSelect.value);
+      });
+    });
+  </script>
+
+</body>
+</html>

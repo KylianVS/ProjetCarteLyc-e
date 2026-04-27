@@ -1,0 +1,2786 @@
+{
+  "version": 1,
+  "floors": {
+    "etage": {
+      "label": "Étage",
+      "svg": "etage.svg",
+      "viewBox": {
+        "minX": 0,
+        "minY": 0,
+        "width": 2990.94,
+        "height": 2400.26
+      },
+      "rooms": [
+        {
+          "id": "sdc28",
+          "displayName": "Salle 28",
+          "navigationNode": {
+            "x": 503.06,
+            "y": 170.3,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc27",
+          "displayName": "Salle 27",
+          "navigationNode": {
+            "x": 929.78,
+            "y": 160.51,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc26",
+          "displayName": "Salle 26",
+          "navigationNode": {
+            "x": 765.03,
+            "y": -185.24,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc25",
+          "displayName": "Salle 25",
+          "navigationNode": {
+            "x": 1548.32,
+            "y": 587.23,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc24",
+          "displayName": "Salle 24",
+          "navigationNode": {
+            "x": 1552.24,
+            "y": 867.14,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc23",
+          "displayName": "Salle 23",
+          "navigationNode": {
+            "x": 1558.11,
+            "y": 1264.5,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc22",
+          "displayName": "Salle 22",
+          "navigationNode": {
+            "x": 1473.94,
+            "y": 698.8,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc21",
+          "displayName": "Salle 21",
+          "navigationNode": {
+            "x": 1483.73,
+            "y": 827.99,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc20",
+          "displayName": "Salle 20",
+          "navigationNode": {
+            "x": 1483.73,
+            "y": 1004.16,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc19",
+          "displayName": "Salle 19",
+          "navigationNode": {
+            "x": 1286.03,
+            "y": 1348.67,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc18",
+          "displayName": "Salle 18",
+          "navigationNode": {
+            "x": 1025.69,
+            "y": 1597.26,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc17",
+          "displayName": "Salle 17",
+          "navigationNode": {
+            "x": 947.39,
+            "y": 1677.51,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc16",
+          "displayName": "Salle 16",
+          "navigationNode": {
+            "x": 671.4,
+            "y": 1918.28,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc15",
+          "displayName": "Salle 15",
+          "navigationNode": {
+            "x": 600.93,
+            "y": 1969.17,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc14",
+          "displayName": "Salle 14",
+          "navigationNode": {
+            "x": 454.12,
+            "y": 2200.15,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc13",
+          "displayName": "Salle 13",
+          "navigationNode": {
+            "x": 737.95,
+            "y": 1961.34,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc12",
+          "displayName": "Salle 12",
+          "navigationNode": {
+            "x": 994.37,
+            "y": 1724.49,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc11",
+          "displayName": "Salle 11",
+          "navigationNode": {
+            "x": 1072.67,
+            "y": 1646.19,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "reservechimie",
+          "displayName": "Réserve chimie",
+          "navigationNode": {
+            "x": 829.95,
+            "y": 1879.13,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null22",
+          "displayName": "Zone 22",
+          "navigationNode": {
+            "x": 689.01,
+            "y": 2288.23,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null21",
+          "displayName": "Zone 21",
+          "navigationNode": {
+            "x": 602.89,
+            "y": 2239.29,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null20",
+          "displayName": "Zone 20",
+          "navigationNode": {
+            "x": 559.82,
+            "y": 2198.19,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null19",
+          "displayName": "Zone 19",
+          "navigationNode": {
+            "x": 1563.98,
+            "y": 1336.92,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "salledesprofs",
+          "displayName": "Salle des profs",
+          "navigationNode": {
+            "x": 2018.1,
+            "y": 1591.39,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "proviseur",
+          "displayName": "Proviseur",
+          "navigationNode": {
+            "x": 2568.14,
+            "y": 1475.9,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "nav_etage_41",
+          "displayName": "Escalier 8",
+          "navigationNode": {
+            "x": 434.55,
+            "y": 172.25,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin23",
+          "displayName": "Administration 23",
+          "navigationNode": {
+            "x": 2679.71,
+            "y": 1607.05,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin22",
+          "displayName": "Administration 22",
+          "navigationNode": {
+            "x": 1912.4,
+            "y": 1481.77,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin21",
+          "displayName": "Administration 21",
+          "navigationNode": {
+            "x": 2593.58,
+            "y": 1599.22,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin20",
+          "displayName": "Administration 20",
+          "navigationNode": {
+            "x": 2754.09,
+            "y": 1603.13,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin19",
+          "displayName": "Administration 19",
+          "navigationNode": {
+            "x": 2857.84,
+            "y": 1483.73,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin18",
+          "displayName": "Administration 18",
+          "navigationNode": {
+            "x": 2806.94,
+            "y": 1470.03,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin17",
+          "displayName": "Administration 17",
+          "navigationNode": {
+            "x": 2714.94,
+            "y": 1468.07,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin16",
+          "displayName": "Administration 16",
+          "navigationNode": {
+            "x": 2620.99,
+            "y": 1464.15,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin15",
+          "displayName": "Administration 15",
+          "navigationNode": {
+            "x": 2022.02,
+            "y": 1485.69,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin14",
+          "displayName": "Administration 14",
+          "navigationNode": {
+            "x": 1425,
+            "y": 215.32,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "Ascenceur2",
+          "displayName": "Ascenseur 2",
+          "navigationNode": {
+            "x": 2499.63,
+            "y": 1552.24,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "escaliersecours",
+          "displayName": "Escalier de secours",
+          "navigationNode": {
+            "x": 1321.26,
+            "y": 291.66,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "escalier4",
+          "displayName": "Escalier 4",
+          "navigationNode": {
+            "x": 1493.51,
+            "y": 1403.47,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "ascalier3",
+          "displayName": "Escalier 3",
+          "navigationNode": {
+            "x": 2280.4,
+            "y": 1440.66,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "nav_etage_40",
+          "displayName": "Escalier7",
+          "navigationNode": {
+            "x": 986.54,
+            "y": 164.42,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc29",
+          "displayName": "Salle 29",
+          "navigationNode": {
+            "x": 1538.53,
+            "y": 399.31,
+            "usage": "Destination"
+          }
+        }
+      ],
+      "navigationNodes": [
+        {
+          "id": "nav_etage_1",
+          "displayName": "Navigation 1",
+          "usage": "Navigation",
+          "x": 2278.44,
+          "y": 1526.79
+        },
+        {
+          "id": "nav_etage_2",
+          "displayName": "Navigation 2",
+          "usage": "Navigation",
+          "x": 2020.06,
+          "y": 1524.83
+        },
+        {
+          "id": "nav_etage_3",
+          "displayName": "Navigation 3",
+          "usage": "Navigation",
+          "x": 1908.49,
+          "y": 1520.92
+        },
+        {
+          "id": "nav_etage_5",
+          "displayName": "Navigation 5",
+          "usage": "Navigation",
+          "x": 1526.79,
+          "y": 1515.05
+        },
+        {
+          "id": "nav_etage_6",
+          "displayName": "Navigation 6",
+          "usage": "Navigation",
+          "x": 1530.7,
+          "y": 1403.47
+        },
+        {
+          "id": "nav_etage_7",
+          "displayName": "Navigation 7",
+          "usage": "Navigation",
+          "x": 1526.79,
+          "y": 1336.92
+        },
+        {
+          "id": "nav_etage_8",
+          "displayName": "Navigation 8",
+          "usage": "Navigation",
+          "x": 1517,
+          "y": 1266.45
+        },
+        {
+          "id": "nav_etage_9",
+          "displayName": "Navigation 9",
+          "usage": "Navigation",
+          "x": 1518.96,
+          "y": 1004.16
+        },
+        {
+          "id": "nav_etage_10",
+          "displayName": "Navigation 10",
+          "usage": "Navigation",
+          "x": 1509.17,
+          "y": 871.05
+        },
+        {
+          "id": "nav_etage_11",
+          "displayName": "Navigation 11",
+          "usage": "Navigation",
+          "x": 1511.13,
+          "y": 826.03
+        },
+        {
+          "id": "nav_etage_12",
+          "displayName": "Navigation 12",
+          "usage": "Navigation",
+          "x": 1505.26,
+          "y": 700.76
+        },
+        {
+          "id": "nav_etage_13",
+          "displayName": "Navigation 13",
+          "usage": "Navigation",
+          "x": 1505.26,
+          "y": 591.14
+        },
+        {
+          "id": "nav_etage_14",
+          "displayName": "Navigation 14",
+          "usage": "Navigation",
+          "x": 1497.43,
+          "y": 401.27
+        },
+        {
+          "id": "nav_etage_15",
+          "displayName": "Navigation 15",
+          "usage": "Navigation",
+          "x": 1491.56,
+          "y": 297.53
+        },
+        {
+          "id": "nav_etage_16",
+          "displayName": "Navigation 16",
+          "usage": "Navigation",
+          "x": 1423.05,
+          "y": 295.57
+        },
+        {
+          "id": "nav_etage_17",
+          "displayName": "Navigation 17",
+          "usage": "Navigation",
+          "x": 1284.07,
+          "y": 1517
+        },
+        {
+          "id": "nav_etage_18",
+          "displayName": "Navigation 18",
+          "usage": "Navigation",
+          "x": 1205.77,
+          "y": 1481.77
+        },
+        {
+          "id": "nav_etage_19",
+          "displayName": "Navigation 19",
+          "usage": "Navigation",
+          "x": 1049.18,
+          "y": 1622.71
+        },
+        {
+          "id": "nav_etage_20",
+          "displayName": "Navigation 20",
+          "usage": "Navigation",
+          "x": 970.88,
+          "y": 1702.96
+        },
+        {
+          "id": "nav_etage_21",
+          "displayName": "Navigation 21",
+          "usage": "Navigation",
+          "x": 798.63,
+          "y": 1853.68
+        },
+        {
+          "id": "nav_etage_22",
+          "displayName": "Navigation 22",
+          "usage": "Navigation",
+          "x": 716.42,
+          "y": 1933.94
+        },
+        {
+          "id": "nav_etage_23",
+          "displayName": "Navigation 23",
+          "usage": "Navigation",
+          "x": 649.86,
+          "y": 1955.47
+        },
+        {
+          "id": "nav_etage_24",
+          "displayName": "Navigation 24",
+          "usage": "Navigation",
+          "x": 567.65,
+          "y": 2090.53
+        },
+        {
+          "id": "nav_etage_25",
+          "displayName": "Navigation 25",
+          "usage": "Navigation",
+          "x": 602.89,
+          "y": 2153.17
+        },
+        {
+          "id": "nav_etage_26",
+          "displayName": "Navigation 26",
+          "usage": "Navigation",
+          "x": 630.29,
+          "y": 2200.15
+        },
+        {
+          "id": "nav_etage_27",
+          "displayName": "Navigation 27",
+          "usage": "Navigation",
+          "x": 653.78,
+          "y": 2249.08
+        },
+        {
+          "id": "nav_etage_28",
+          "displayName": "Navigation 28",
+          "usage": "Navigation",
+          "x": 651.82,
+          "y": 2288.23
+        },
+        {
+          "id": "nav_etage_29",
+          "displayName": "Navigation 29",
+          "usage": "Navigation",
+          "x": 1329.09,
+          "y": 1395.64
+        },
+        {
+          "id": "nav_etage_30",
+          "displayName": "Navigation 30",
+          "usage": "Navigation",
+          "x": 1419.13,
+          "y": 1309.52
+        },
+        {
+          "id": "nav_etage_31",
+          "displayName": "Navigation 31",
+          "usage": "Navigation",
+          "x": 2497.67,
+          "y": 1532.66
+        },
+        {
+          "id": "nav_etage_32",
+          "displayName": "Navigation 32",
+          "usage": "Navigation",
+          "x": 2566.18,
+          "y": 1536.58
+        },
+        {
+          "id": "nav_etage_33",
+          "displayName": "Navigation 33",
+          "usage": "Navigation",
+          "x": 2622.94,
+          "y": 1538.54
+        },
+        {
+          "id": "nav_etage_34",
+          "displayName": "Navigation 34",
+          "usage": "Navigation",
+          "x": 2595.54,
+          "y": 1540.49
+        },
+        {
+          "id": "nav_etage_35",
+          "displayName": "Navigation 35",
+          "usage": "Navigation",
+          "x": 2677.75,
+          "y": 1538.54
+        },
+        {
+          "id": "nav_etage_36",
+          "displayName": "Navigation 36",
+          "usage": "Navigation",
+          "x": 2711.03,
+          "y": 1540.49
+        },
+        {
+          "id": "nav_etage_37",
+          "displayName": "Navigation 37",
+          "usage": "Navigation",
+          "x": 2756.05,
+          "y": 1540.49
+        },
+        {
+          "id": "nav_etage_38",
+          "displayName": "Navigation 38",
+          "usage": "Navigation",
+          "x": 2804.98,
+          "y": 1544.41
+        },
+        {
+          "id": "nav_etage_39",
+          "displayName": "Navigation 39",
+          "usage": "Navigation",
+          "x": 2853.92,
+          "y": 1548.32
+        }
+      ],
+      "links": [
+        {
+          "from": "ascalier3",
+          "to": "nav_etage_1",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_1",
+          "to": "nav_etage_31",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_31",
+          "to": "Ascenceur2",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_31",
+          "to": "nav_etage_32",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_32",
+          "to": "proviseur",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_32",
+          "to": "nav_etage_34",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_34",
+          "to": "admin21",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_34",
+          "to": "nav_etage_33",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_33",
+          "to": "admin16",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_33",
+          "to": "nav_etage_35",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_35",
+          "to": "admin23",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_35",
+          "to": "nav_etage_36",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_36",
+          "to": "admin17",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_36",
+          "to": "nav_etage_37",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_37",
+          "to": "admin20",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_37",
+          "to": "nav_etage_38",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_38",
+          "to": "admin18",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_38",
+          "to": "nav_etage_39",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_39",
+          "to": "admin19",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_1",
+          "to": "nav_etage_2",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_2",
+          "to": "admin15",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_2",
+          "to": "salledesprofs",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_2",
+          "to": "nav_etage_3",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_3",
+          "to": "admin22",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_3",
+          "to": "nav_etage_5",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_5",
+          "to": "nav_etage_6",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_6",
+          "to": "escalier4",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_6",
+          "to": "nav_etage_7",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_7",
+          "to": "null19",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_7",
+          "to": "nav_etage_8",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_8",
+          "to": "sdc23",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_8",
+          "to": "nav_etage_9",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_9",
+          "to": "sdc20",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_9",
+          "to": "nav_etage_10",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_10",
+          "to": "sdc24",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_10",
+          "to": "nav_etage_11",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_11",
+          "to": "sdc21",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_11",
+          "to": "nav_etage_12",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_12",
+          "to": "sdc22",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_12",
+          "to": "nav_etage_13",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_13",
+          "to": "sdc25",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_13",
+          "to": "nav_etage_14",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_14",
+          "to": "sdc29",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_14",
+          "to": "nav_etage_15",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_15",
+          "to": "nav_etage_16",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_16",
+          "to": "admin14",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_16",
+          "to": "escaliersecours",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_8",
+          "to": "nav_etage_30",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_30",
+          "to": "nav_etage_29",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_29",
+          "to": "sdc19",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_29",
+          "to": "nav_etage_17",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_17",
+          "to": "nav_etage_5",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_17",
+          "to": "nav_etage_18",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_29",
+          "to": "nav_etage_18",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_18",
+          "to": "nav_etage_19",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_19",
+          "to": "sdc18",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_19",
+          "to": "sdc11",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_19",
+          "to": "nav_etage_20",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_20",
+          "to": "sdc12",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_20",
+          "to": "sdc17",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_20",
+          "to": "nav_etage_21",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_21",
+          "to": "reservechimie",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_21",
+          "to": "nav_etage_22",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_22",
+          "to": "sdc13",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_22",
+          "to": "nav_etage_23",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_23",
+          "to": "sdc16",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_23",
+          "to": "sdc15",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_23",
+          "to": "nav_etage_24",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_24",
+          "to": "nav_etage_25",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_25",
+          "to": "null20",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_25",
+          "to": "nav_etage_26",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_26",
+          "to": "null21",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_26",
+          "to": "nav_etage_27",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_27",
+          "to": "nav_etage_28",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_28",
+          "to": "null22",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_24",
+          "to": "sdc14",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_etage_41",
+          "to": "sdc28",
+          "bidirectional": true
+        },
+        {
+          "from": "sdc27",
+          "to": "nav_etage_40",
+          "bidirectional": true
+        }
+      ]
+    },
+    "rdc": {
+      "label": "RDC",
+      "svg": "rdc.svg",
+      "viewBox": {
+        "minX": 0,
+        "minY": 0,
+        "width": 3329.39,
+        "height": 2737
+      },
+      "rooms": [
+        {
+          "id": "sdc10",
+          "displayName": "Salle 10",
+          "navigationNode": {
+            "x": 1320.43,
+            "y": 435.78,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc9",
+          "displayName": "Salle 9",
+          "navigationNode": {
+            "x": 1429.37,
+            "y": 435.78,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "gymnase",
+          "displayName": "Gymnase",
+          "navigationNode": {
+            "x": 220,
+            "y": 1250.69,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "wc",
+          "displayName": "WC",
+          "navigationNode": {
+            "x": 2305.3,
+            "y": 1202.76,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "viescolaire",
+          "displayName": "Vie scolaire",
+          "navigationNode": {
+            "x": 2501.4,
+            "y": 1174.43,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "acceuil",
+          "displayName": "Accueil",
+          "navigationNode": {
+            "x": 2935.01,
+            "y": 1165.72,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "cuisine",
+          "displayName": "Cuisine",
+          "navigationNode": {
+            "x": 3155.08,
+            "y": 1233.26,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "refprof",
+          "displayName": "Réf. profs",
+          "navigationNode": {
+            "x": 2887.07,
+            "y": 1634.18,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc8",
+          "displayName": "Salle 8",
+          "navigationNode": {
+            "x": 2093.94,
+            "y": 984.87,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc7",
+          "displayName": "Salle 7",
+          "navigationNode": {
+            "x": 2074.33,
+            "y": 919.5,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null15",
+          "displayName": "Zone 15",
+          "navigationNode": {
+            "x": 2001.33,
+            "y": 926.83,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null14",
+          "displayName": "Zone 14",
+          "navigationNode": {
+            "x": 2019.86,
+            "y": 989.22,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null13",
+          "displayName": "Zone 13",
+          "navigationNode": {
+            "x": 2257.36,
+            "y": 1265.95,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "atelierbts",
+          "displayName": "Atelier BTS",
+          "navigationNode": {
+            "x": 1882.59,
+            "y": 1263.77,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc6",
+          "displayName": "Salle 6",
+          "navigationNode": {
+            "x": 1283.38,
+            "y": 1422.83,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc5",
+          "displayName": "Salle 5",
+          "navigationNode": {
+            "x": 1370.54,
+            "y": 1422.83,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc4",
+          "displayName": "Salle 4",
+          "navigationNode": {
+            "x": 1119.96,
+            "y": 1832.46,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc3",
+          "displayName": "Salle 3",
+          "navigationNode": {
+            "x": 1024.09,
+            "y": 1662.51,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc2",
+          "displayName": "Salle 2",
+          "navigationNode": {
+            "x": 1021.91,
+            "y": 1780.17,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "sdc1",
+          "displayName": "Salle 1",
+          "navigationNode": {
+            "x": 1024.09,
+            "y": 1481.66,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null12",
+          "displayName": "Zone 12",
+          "navigationNode": {
+            "x": 1279.03,
+            "y": 1832.46,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null11",
+          "displayName": "Zone 11",
+          "navigationNode": {
+            "x": 1126.5,
+            "y": 2030.74,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null10",
+          "displayName": "Zone 10",
+          "navigationNode": {
+            "x": 965.26,
+            "y": 2126.62,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null9",
+          "displayName": "Zone 9",
+          "navigationNode": {
+            "x": 882.46,
+            "y": 1943.59,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin13",
+          "displayName": "Administration 13",
+          "navigationNode": {
+            "x": 1533.96,
+            "y": 1470.76,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin12",
+          "displayName": "Administration 12",
+          "navigationNode": {
+            "x": 1566.64,
+            "y": 1553.56,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin11",
+          "displayName": "Administration 11",
+          "navigationNode": {
+            "x": 1409.76,
+            "y": 1614.57,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin10",
+          "displayName": "Administration 10",
+          "navigationNode": {
+            "x": 1381.44,
+            "y": 1551.38,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin9",
+          "displayName": "Administration 9",
+          "navigationNode": {
+            "x": 1357.47,
+            "y": 1597.14,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin8",
+          "displayName": "Administration 8",
+          "navigationNode": {
+            "x": 1385.79,
+            "y": 1645.08,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin7",
+          "displayName": "Administration 7",
+          "navigationNode": {
+            "x": 2821.7,
+            "y": 2235.56,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin6",
+          "displayName": "Administration 6",
+          "navigationNode": {
+            "x": 2932.83,
+            "y": 2226.84,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin5",
+          "displayName": "Administration 5",
+          "navigationNode": {
+            "x": 3006.91,
+            "y": 2224.67,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin4",
+          "displayName": "Administration 4",
+          "navigationNode": {
+            "x": 3128.93,
+            "y": 2220.31,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin3",
+          "displayName": "Administration 3",
+          "navigationNode": {
+            "x": 3070.1,
+            "y": 2309.64,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin2",
+          "displayName": "Administration 2",
+          "navigationNode": {
+            "x": 3013.45,
+            "y": 2337.97,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "admin1",
+          "displayName": "Administration 1",
+          "navigationNode": {
+            "x": 3013.45,
+            "y": 2525.36,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "Atelier5",
+          "displayName": "Atelier 5",
+          "navigationNode": {
+            "x": 2555.87,
+            "y": 2298.75,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "Atelier4",
+          "displayName": "Atelier 4",
+          "navigationNode": {
+            "x": 2477.43,
+            "y": 2111.36,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "Atelier3",
+          "displayName": "Atelier 3",
+          "navigationNode": {
+            "x": 2348.88,
+            "y": 2213.77,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "Atelier2",
+          "displayName": "Atelier 2",
+          "navigationNode": {
+            "x": 1893.48,
+            "y": 2261.71,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "SalleAteliers",
+          "displayName": "Salle ateliers",
+          "navigationNode": {
+            "x": 1377.08,
+            "y": 2244.28,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "Atelier1",
+          "displayName": "Atelier 1",
+          "navigationNode": {
+            "x": 1305.17,
+            "y": 2078.68,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "infirmerie",
+          "displayName": "Infirmerie",
+          "navigationNode": {
+            "x": 2253,
+            "y": 435.78,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null8",
+          "displayName": "Zone 8",
+          "navigationNode": {
+            "x": 2030.75,
+            "y": 344.27,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null7",
+          "displayName": "Zone 7",
+          "navigationNode": {
+            "x": 2246.47,
+            "y": 342.09,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null6",
+          "displayName": "Zone 6",
+          "navigationNode": {
+            "x": 2068.91,
+            "y": 431.39,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null5",
+          "displayName": "Zone 5",
+          "navigationNode": {
+            "x": 2058.12,
+            "y": 503.08,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null4",
+          "displayName": "Zone 4",
+          "navigationNode": {
+            "x": 2246.47,
+            "y": 505.51,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null3",
+          "displayName": "Zone 3",
+          "navigationNode": {
+            "x": 2250.82,
+            "y": 564.34,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "null1",
+          "displayName": "Zone 1",
+          "navigationNode": {
+            "x": 1886.72,
+            "y": 224.52,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "cdi",
+          "displayName": "CDI",
+          "navigationNode": {
+            "x": 2255.18,
+            "y": 135.69,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "permanence",
+          "displayName": "Permanence",
+          "navigationNode": {
+            "x": 2401.17,
+            "y": 1255.05,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "refectoire",
+          "displayName": "Réfectoire",
+          "navigationNode": {
+            "x": 2634.31,
+            "y": 1246.34,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "Ascenceur",
+          "displayName": "Ascenseur",
+          "navigationNode": {
+            "x": 2911.04,
+            "y": 1241.98,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "escalier2",
+          "displayName": "Escalier 2",
+          "navigationNode": {
+            "x": 2728.01,
+            "y": 1163.54,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "escalier",
+          "displayName": "Escalier",
+          "navigationNode": {
+            "x": 1921.81,
+            "y": 1220.19,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "nav_rdc_74",
+          "displayName": "Escalier 6",
+          "navigationNode": {
+            "x": 1089.46,
+            "y": 429.25,
+            "usage": "Destination"
+          }
+        },
+        {
+          "id": "nav_rdc_73",
+          "displayName": "Escalier 5",
+          "navigationNode": {
+            "x": 1634.19,
+            "y": 420.53,
+            "usage": "Destination"
+          }
+        }
+      ],
+      "navigationNodes": [
+        {
+          "id": "nav_rdc_1",
+          "displayName": "Accueil",
+          "usage": "Navigation",
+          "x": 2823.88,
+          "y": 1034.98
+        },
+        {
+          "id": "nav_rdc_2",
+          "displayName": "Navigation 2",
+          "usage": "Navigation",
+          "x": 2817.34,
+          "y": 1213.65
+        },
+        {
+          "id": "nav_rdc_3",
+          "displayName": "Navigation 3",
+          "usage": "Navigation",
+          "x": 2503.58,
+          "y": 1224.55
+        },
+        {
+          "id": "nav_rdc_4",
+          "displayName": "Navigation 4",
+          "usage": "Navigation",
+          "x": 2063.44,
+          "y": 1228.9
+        },
+        {
+          "id": "nav_rdc_5",
+          "displayName": "Navigation 5",
+          "usage": "Navigation",
+          "x": 1917.45,
+          "y": 1326.96
+        },
+        {
+          "id": "nav_rdc_6",
+          "displayName": "Navigation 6",
+          "usage": "Navigation",
+          "x": 1529.6,
+          "y": 1701.73
+        },
+        {
+          "id": "nav_rdc_7",
+          "displayName": "Navigation 7",
+          "usage": "Navigation",
+          "x": 1507.81,
+          "y": 1577.53
+        },
+        {
+          "id": "nav_rdc_8",
+          "displayName": "Navigation 8",
+          "usage": "Navigation",
+          "x": 1486.02,
+          "y": 1451.15
+        },
+        {
+          "id": "nav_rdc_9",
+          "displayName": "Navigation 9",
+          "usage": "Navigation",
+          "x": 1061.13,
+          "y": 1455.51
+        },
+        {
+          "id": "nav_rdc_10",
+          "displayName": "Navigation 10",
+          "usage": "Navigation",
+          "x": 1283.38,
+          "y": 1455.51
+        },
+        {
+          "id": "nav_rdc_11",
+          "displayName": "Navigation 11",
+          "usage": "Navigation",
+          "x": 1370.54,
+          "y": 1453.33
+        },
+        {
+          "id": "nav_rdc_12",
+          "displayName": "Navigation 12",
+          "usage": "Navigation",
+          "x": 1390.15,
+          "y": 1575.35
+        },
+        {
+          "id": "nav_rdc_13",
+          "displayName": "Navigation 13",
+          "usage": "Navigation",
+          "x": 1056.78,
+          "y": 1661.78
+        },
+        {
+          "id": "nav_rdc_14",
+          "displayName": "Navigation 14",
+          "usage": "Navigation",
+          "x": 1054.6,
+          "y": 1779.44
+        },
+        {
+          "id": "nav_rdc_15",
+          "displayName": "Navigation 15",
+          "usage": "Navigation",
+          "x": 1043.7,
+          "y": 1870.96
+        },
+        {
+          "id": "nav_rdc_16",
+          "displayName": "Navigation 16",
+          "usage": "Navigation",
+          "x": 923.86,
+          "y": 1870.96
+        },
+        {
+          "id": "nav_rdc_17",
+          "displayName": "Navigation 17",
+          "usage": "Navigation",
+          "x": 919.5,
+          "y": 1927.61
+        },
+        {
+          "id": "nav_rdc_18",
+          "displayName": "Navigation 18",
+          "usage": "Navigation",
+          "x": 1124.32,
+          "y": 1875.31
+        },
+        {
+          "id": "nav_rdc_19",
+          "displayName": "Navigation 19",
+          "usage": "Navigation",
+          "x": 1276.85,
+          "y": 1879.67
+        },
+        {
+          "id": "nav_rdc_20",
+          "displayName": "Navigation 20",
+          "usage": "Navigation",
+          "x": 1274.67,
+          "y": 2025.66
+        },
+        {
+          "id": "nav_rdc_21",
+          "displayName": "Navigation 21",
+          "usage": "Navigation",
+          "x": 1309.53,
+          "y": 2025.66
+        },
+        {
+          "id": "nav_rdc_22",
+          "displayName": "Navigation 22",
+          "usage": "Navigation",
+          "x": 1167.9,
+          "y": 2032.2
+        },
+        {
+          "id": "nav_rdc_23",
+          "displayName": "Navigation 23",
+          "usage": "Navigation",
+          "x": 1387.97,
+          "y": 1849.17
+        },
+        {
+          "id": "nav_rdc_24",
+          "displayName": "Navigation 24",
+          "usage": "Navigation",
+          "x": 1300.82,
+          "y": 2239.19
+        },
+        {
+          "id": "nav_rdc_25",
+          "displayName": "Navigation 25",
+          "usage": "Navigation",
+          "x": 1773.64,
+          "y": 2230.48
+        },
+        {
+          "id": "nav_rdc_26",
+          "displayName": "Navigation 26",
+          "usage": "Navigation",
+          "x": 1825.94,
+          "y": 2258.8
+        },
+        {
+          "id": "nav_rdc_27",
+          "displayName": "Navigation 27",
+          "usage": "Navigation",
+          "x": 1494.74,
+          "y": 1490.37
+        },
+        {
+          "id": "nav_rdc_28",
+          "displayName": "Navigation 28",
+          "usage": "Navigation",
+          "x": 1919.63,
+          "y": 1257.23
+        },
+        {
+          "id": "nav_rdc_29",
+          "displayName": "Navigation 29",
+          "usage": "Navigation",
+          "x": 2061.26,
+          "y": 987.05
+        },
+        {
+          "id": "nav_rdc_30",
+          "displayName": "Navigation 30",
+          "usage": "Navigation",
+          "x": 2056.9,
+          "y": 956.54
+        },
+        {
+          "id": "nav_rdc_31",
+          "displayName": "Navigation 31",
+          "usage": "Navigation",
+          "x": 2398.99,
+          "y": 1226.73
+        },
+        {
+          "id": "nav_rdc_32",
+          "displayName": "Navigation 32",
+          "usage": "Navigation",
+          "x": 2303.12,
+          "y": 1228.9
+        },
+        {
+          "id": "nav_rdc_33",
+          "displayName": "Navigation 33",
+          "usage": "Navigation",
+          "x": 2259.54,
+          "y": 1231.08
+        },
+        {
+          "id": "nav_rdc_34",
+          "displayName": "Navigation 34",
+          "usage": "Navigation",
+          "x": 2638.67,
+          "y": 1215.83
+        },
+        {
+          "id": "nav_rdc_35",
+          "displayName": "Navigation 35",
+          "usage": "Navigation",
+          "x": 2728.01,
+          "y": 1218.01
+        },
+        {
+          "id": "nav_rdc_36",
+          "displayName": "Navigation 36",
+          "usage": "Navigation",
+          "x": 2908.86,
+          "y": 1211.47
+        },
+        {
+          "id": "nav_rdc_37",
+          "displayName": "Navigation 37",
+          "usage": "Navigation",
+          "x": 2935.01,
+          "y": 1209.29
+        },
+        {
+          "id": "nav_rdc_38",
+          "displayName": "Navigation 38",
+          "usage": "Navigation",
+          "x": 3155.08,
+          "y": 1207.12
+        },
+        {
+          "id": "nav_rdc_39",
+          "displayName": "Navigation 39",
+          "usage": "Navigation",
+          "x": 2634.31,
+          "y": 1551.38
+        },
+        {
+          "id": "nav_rdc_40",
+          "displayName": "Navigation 40",
+          "usage": "Navigation",
+          "x": 2808.63,
+          "y": 1553.56
+        },
+        {
+          "id": "nav_rdc_41",
+          "displayName": "Navigation 41",
+          "usage": "Navigation",
+          "x": 2812.99,
+          "y": 1632
+        },
+        {
+          "id": "nav_rdc_42",
+          "displayName": "Navigation 42",
+          "usage": "Navigation",
+          "x": 2830.42,
+          "y": 673.28
+        },
+        {
+          "id": "nav_rdc_43",
+          "displayName": "Navigation 43",
+          "usage": "Navigation",
+          "x": 2314.01,
+          "y": 568.7
+        },
+        {
+          "id": "nav_rdc_44",
+          "displayName": "Navigation 44",
+          "usage": "Navigation",
+          "x": 2314.01,
+          "y": 505.51
+        },
+        {
+          "id": "nav_rdc_45",
+          "displayName": "Navigation 45",
+          "usage": "Navigation",
+          "x": 2316.19,
+          "y": 435.78
+        },
+        {
+          "id": "nav_rdc_46",
+          "displayName": "Navigation 46",
+          "usage": "Navigation",
+          "x": 2307.48,
+          "y": 344.27
+        },
+        {
+          "id": "nav_rdc_47",
+          "displayName": "Navigation 47",
+          "usage": "Navigation",
+          "x": 2309.66,
+          "y": 135.69
+        },
+        {
+          "id": "nav_rdc_48",
+          "displayName": "Navigation 48",
+          "usage": "Navigation",
+          "x": 2316.19,
+          "y": 673.28
+        },
+        {
+          "id": "nav_rdc_49",
+          "displayName": "Navigation 49",
+          "usage": "Navigation",
+          "x": 1987.18,
+          "y": 666.75
+        },
+        {
+          "id": "nav_rdc_50",
+          "displayName": "Navigation 50",
+          "usage": "Navigation",
+          "x": 1987.18,
+          "y": 514.22
+        },
+        {
+          "id": "nav_rdc_51",
+          "displayName": "Navigation 51",
+          "usage": "Navigation",
+          "x": 1974.1,
+          "y": 348.63
+        },
+        {
+          "id": "nav_rdc_53",
+          "displayName": "Navigation 53",
+          "usage": "Navigation",
+          "x": 2074.33,
+          "y": 87.16
+        },
+        {
+          "id": "nav_rdc_54",
+          "displayName": "Navigation 54",
+          "usage": "Navigation",
+          "x": 1429.37,
+          "y": 651.49
+        },
+        {
+          "id": "nav_rdc_56",
+          "displayName": "Navigation 56",
+          "usage": "Navigation",
+          "x": 1320.43,
+          "y": 649.31
+        },
+        {
+          "id": "nav_rdc_57",
+          "displayName": "Navigation 57",
+          "usage": "Navigation",
+          "x": 2501.4,
+          "y": 1418.47
+        },
+        {
+          "id": "nav_rdc_58",
+          "displayName": "Navigation 58",
+          "usage": "Navigation",
+          "x": 2479.61,
+          "y": 2065.61
+        },
+        {
+          "id": "nav_rdc_59",
+          "displayName": "Navigation 59",
+          "usage": "Navigation",
+          "x": 2470.9,
+          "y": 2215.95
+        },
+        {
+          "id": "nav_rdc_60",
+          "displayName": "Navigation 60",
+          "usage": "Navigation",
+          "x": 2473.07,
+          "y": 2298.75
+        },
+        {
+          "id": "nav_rdc_61",
+          "displayName": "Navigation 61",
+          "usage": "Navigation",
+          "x": 2470.9,
+          "y": 1876.04
+        },
+        {
+          "id": "nav_rdc_62",
+          "displayName": "Navigation 62",
+          "usage": "Navigation",
+          "x": 2810.81,
+          "y": 1869.5
+        },
+        {
+          "id": "nav_rdc_63",
+          "displayName": "Navigation 63",
+          "usage": "Navigation",
+          "x": 2921.93,
+          "y": 1871.68
+        },
+        {
+          "id": "nav_rdc_64",
+          "displayName": "Navigation 64",
+          "usage": "Navigation",
+          "x": 2998.19,
+          "y": 1873.86
+        },
+        {
+          "id": "nav_rdc_65",
+          "displayName": "Navigation 65",
+          "usage": "Navigation",
+          "x": 3139.82,
+          "y": 1871.68
+        },
+        {
+          "id": "nav_rdc_66",
+          "displayName": "Navigation 66",
+          "usage": "Navigation",
+          "x": 3015.63,
+          "y": 2309.64
+        },
+        {
+          "id": "nav_rdc_67",
+          "displayName": "Navigation 67",
+          "usage": "Navigation",
+          "x": 220,
+          "y": 644.96
+        },
+        {
+          "id": "nav_rdc_68",
+          "displayName": "Navigation 68",
+          "usage": "Navigation",
+          "x": 1133.04,
+          "y": 2117.9
+        },
+        {
+          "id": "nav_rdc_69",
+          "displayName": "Navigation 69",
+          "usage": "Navigation",
+          "x": 1032.81,
+          "y": 2122.26
+        },
+        {
+          "id": "nav_rdc_70",
+          "displayName": "Navigation 70",
+          "usage": "Navigation",
+          "x": 1980.64,
+          "y": 442.32
+        },
+        {
+          "id": "nav_rdc_71",
+          "displayName": "Navigation 71",
+          "usage": "Navigation",
+          "x": 2063.44,
+          "y": 215.71
+        },
+        {
+          "id": "nav_rdc_75",
+          "displayName": "Navigation 75",
+          "usage": "Navigation",
+          "x": 1074.21,
+          "y": 644.96
+        },
+        {
+          "id": "nav_rdc_76",
+          "displayName": "Navigation 76",
+          "usage": "Navigation",
+          "x": 1638.55,
+          "y": 653.67
+        }
+      ],
+      "links": [
+        {
+          "from": "nav_rdc_56",
+          "to": "nav_rdc_54",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_56",
+          "to": "nav_rdc_67",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_67",
+          "to": "gymnase",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_54",
+          "to": "nav_rdc_49",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_56",
+          "to": "sdc10",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_51",
+          "to": "null8",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_51",
+          "to": "nav_rdc_50",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_50",
+          "to": "nav_rdc_49",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_50",
+          "to": "null5",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_51",
+          "to": "nav_rdc_70",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_50",
+          "to": "nav_rdc_70",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_49",
+          "to": "nav_rdc_48",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_48",
+          "to": "nav_rdc_43",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_43",
+          "to": "nav_rdc_44",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_44",
+          "to": "nav_rdc_45",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_45",
+          "to": "nav_rdc_46",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_46",
+          "to": "nav_rdc_47",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_47",
+          "to": "cdi",
+          "bidirectional": true
+        },
+        {
+          "from": "cdi",
+          "to": "nav_rdc_53",
+          "bidirectional": true
+        },
+        {
+          "from": "null1",
+          "to": "nav_rdc_71",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_71",
+          "to": "nav_rdc_53",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_42",
+          "to": "nav_rdc_48",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_1",
+          "to": "nav_rdc_42",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_1",
+          "to": "nav_rdc_2",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_2",
+          "to": "nav_rdc_36",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_36",
+          "to": "Ascenceur",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_36",
+          "to": "nav_rdc_37",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_37",
+          "to": "acceuil",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_37",
+          "to": "nav_rdc_38",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_38",
+          "to": "cuisine",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_2",
+          "to": "nav_rdc_35",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_35",
+          "to": "escalier2",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_35",
+          "to": "nav_rdc_34",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_34",
+          "to": "refectoire",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_3",
+          "to": "nav_rdc_34",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_3",
+          "to": "viescolaire",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_3",
+          "to": "nav_rdc_57",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_3",
+          "to": "nav_rdc_31",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_31",
+          "to": "permanence",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_31",
+          "to": "nav_rdc_32",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_32",
+          "to": "wc",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_32",
+          "to": "nav_rdc_33",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_33",
+          "to": "null13",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_33",
+          "to": "nav_rdc_4",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_57",
+          "to": "nav_rdc_61",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_61",
+          "to": "nav_rdc_58",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_58",
+          "to": "Atelier4",
+          "bidirectional": true
+        },
+        {
+          "from": "Atelier4",
+          "to": "nav_rdc_59",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_59",
+          "to": "Atelier3",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_59",
+          "to": "nav_rdc_60",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_60",
+          "to": "Atelier5",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_61",
+          "to": "nav_rdc_62",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_62",
+          "to": "nav_rdc_63",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_63",
+          "to": "nav_rdc_64",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_64",
+          "to": "nav_rdc_65",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_62",
+          "to": "admin7",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_63",
+          "to": "admin6",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_64",
+          "to": "admin5",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_65",
+          "to": "admin4",
+          "bidirectional": true
+        },
+        {
+          "from": "admin5",
+          "to": "nav_rdc_66",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_66",
+          "to": "admin3",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_66",
+          "to": "admin2",
+          "bidirectional": true
+        },
+        {
+          "from": "admin2",
+          "to": "admin1",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_4",
+          "to": "nav_rdc_29",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_29",
+          "to": "nav_rdc_30",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_30",
+          "to": "sdc7",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_30",
+          "to": "null15",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_30",
+          "to": "null14",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_30",
+          "to": "sdc8",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_4",
+          "to": "nav_rdc_28",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_28",
+          "to": "escalier",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_28",
+          "to": "atelierbts",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_28",
+          "to": "nav_rdc_5",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_5",
+          "to": "nav_rdc_6",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_6",
+          "to": "nav_rdc_7",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_7",
+          "to": "admin12",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_7",
+          "to": "nav_rdc_12",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_12",
+          "to": "admin11",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_12",
+          "to": "admin8",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_12",
+          "to": "admin9",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_12",
+          "to": "admin10",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_7",
+          "to": "nav_rdc_27",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_27",
+          "to": "admin13",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_27",
+          "to": "nav_rdc_8",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_8",
+          "to": "nav_rdc_11",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_11",
+          "to": "sdc5",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_11",
+          "to": "nav_rdc_10",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_10",
+          "to": "sdc6",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_10",
+          "to": "nav_rdc_9",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_9",
+          "to": "sdc1",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_9",
+          "to": "nav_rdc_13",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_13",
+          "to": "sdc3",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_13",
+          "to": "nav_rdc_14",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_14",
+          "to": "sdc2",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_14",
+          "to": "nav_rdc_15",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_15",
+          "to": "nav_rdc_16",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_16",
+          "to": "nav_rdc_17",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_17",
+          "to": "null9",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_15",
+          "to": "nav_rdc_18",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_18",
+          "to": "sdc4",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_18",
+          "to": "nav_rdc_19",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_19",
+          "to": "null12",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_19",
+          "to": "nav_rdc_23",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_23",
+          "to": "nav_rdc_6",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_19",
+          "to": "nav_rdc_20",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_20",
+          "to": "nav_rdc_21",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_21",
+          "to": "Atelier1",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_20",
+          "to": "nav_rdc_22",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_22",
+          "to": "null11",
+          "bidirectional": true
+        },
+        {
+          "from": "null11",
+          "to": "nav_rdc_68",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_68",
+          "to": "nav_rdc_69",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_69",
+          "to": "null10",
+          "bidirectional": true
+        },
+        {
+          "from": "Atelier1",
+          "to": "nav_rdc_24",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_24",
+          "to": "SalleAteliers",
+          "bidirectional": true
+        },
+        {
+          "from": "SalleAteliers",
+          "to": "nav_rdc_25",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_25",
+          "to": "nav_rdc_26",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_26",
+          "to": "Atelier2",
+          "bidirectional": true
+        },
+        {
+          "from": "refectoire",
+          "to": "nav_rdc_39",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_39",
+          "to": "nav_rdc_40",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_40",
+          "to": "nav_rdc_41",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_41",
+          "to": "refprof",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_56",
+          "to": "nav_rdc_75",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_75",
+          "to": "nav_rdc_74",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_54",
+          "to": "nav_rdc_76",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_76",
+          "to": "nav_rdc_73",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_54",
+          "to": "sdc9",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_5",
+          "to": "nav_rdc_4",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_76",
+          "to": "nav_rdc_49",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_43",
+          "to": "null3",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_44",
+          "to": "null4",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_45",
+          "to": "infirmerie",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_46",
+          "to": "null7",
+          "bidirectional": true
+        },
+        {
+          "from": "nav_rdc_70",
+          "to": "null6",
+          "bidirectional": true
+        }
+      ]
+    }
+  },
+  "globalLinks": [
+    {
+      "from": "rdc:escalier",
+      "to": "etage:escalier4",
+      "bidirectional": true
+    },
+    {
+      "from": "rdc:escalier2",
+      "to": "etage:ascalier3",
+      "bidirectional": true
+    },
+    {
+      "from": "rdc:nav_rdc_73",
+      "to": "etage:nav_etage_40",
+      "bidirectional": true
+    },
+    {
+      "from": "rdc:nav_rdc_74",
+      "to": "etage:nav_etage_41",
+      "bidirectional": true
+    }
+  ]
+}
